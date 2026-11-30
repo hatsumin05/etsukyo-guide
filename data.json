@@ -1,6 +1,6 @@
 {
-  "lastSynced": "2026-11-29",
-  "lastSyncedAt": "2026-11-29T10:56:28+09:00",
+  "lastSynced": "2026-11-30",
+  "lastSyncedAt": "2026-11-30T11:34:26+09:00",
   "sources": [
     {
       "id": "qulii",
@@ -171,32 +171,6 @@
         "英語"
       ],
       "url": "https://www.afs.or.jp/goabroad/year-programs/"
-    },
-    {
-      "id": "tokoron-tcs15-poster-2026",
-      "title": "2026 韓中日3か国小中高校生ポスターコンテスト",
-      "org": "韓国外交部",
-      "type": "コンテスト",
-      "audience": "小・中・高校生限定 / 韓中日3カ国の小学生・中学生・高校生および同年齢の青少年",
-      "deadline": "2026年11月29日 (日) 作品提出・応募締切、必着",
-      "eventStart": null,
-      "eventEnd": null,
-      "applyStart": null,
-      "applyEnd": "2026-11-29",
-      "format": "submission",
-      "area": {
-        "scope": "national",
-        "label": "地域制限なし",
-        "prefectures": [],
-        "note": ""
-      },
-      "venue": null,
-      "onlineTool": null,
-      "summary": "テーマにそったポスター(テーマ: 「ともに描いた15年、ともに歩む未来」)を募集。",
-      "tags": [
-        "デザイン"
-      ],
-      "url": "https://compe.japandesign.ne.jp/tcs15-poster-2026/"
     },
     {
       "id": "tokoron-ibaraki-esports-game-creaters-2026",
@@ -1479,6 +1453,34 @@
       "url": "https://compe.japandesign.ne.jp/kyoto-seika-award-2027/"
     },
     {
+      "id": "tokoron-aizuwakamatsu-procon-2027",
+      "title": "プログラミングコンテスト「あいづプロコン 2026」",
+      "org": "デジタル未来アート事業実行委員会 共催:福島県会津若松市、会津若松市教育委員会",
+      "type": "コンテスト",
+      "audience": "小・中・高校生限定 / 日本国内に在住する、小学生~高校生の方",
+      "deadline": "2027年01月14日 (木) 作品提出・応募締切、必着",
+      "eventStart": null,
+      "eventEnd": null,
+      "applyStart": null,
+      "applyEnd": "2027-01-14",
+      "format": "submission",
+      "area": {
+        "scope": "national",
+        "label": "地域制限なし",
+        "prefectures": [],
+        "note": ""
+      },
+      "venue": null,
+      "onlineTool": null,
+      "summary": "小・中・高校生によるプログラミング作品を募集。",
+      "tags": [
+        "プログラミング",
+        "映像制作",
+        "文章・作文"
+      ],
+      "url": "https://compe.japandesign.ne.jp/aizuwakamatsu-procon-2027/"
+    },
+    {
       "id": "tokoron-mobility-design-2027",
       "title": "第15回 モビリティデザインコンテスト",
       "org": "公益社団法人自動車技術会 デザイン部門委員会",
@@ -1503,6 +1505,30 @@
         "デザイン"
       ],
       "url": "https://compe.japandesign.ne.jp/mobility-design-2027/"
+    },
+    {
+      "id": "tokoron-fujisan-e-kingashinnen-2027",
+      "title": "第24回 富士さんへ謹賀新年～富士山あて年賀状～",
+      "org": "富士山憲章山梨県推進会議",
+      "type": "コンテスト",
+      "audience": "参加資格の制限なし",
+      "deadline": "2027年01月15日 (金) 作品提出・応募締切、必着※持参の場合は、平日9:00~16:30",
+      "eventStart": null,
+      "eventEnd": null,
+      "applyStart": null,
+      "applyEnd": "2027-01-15",
+      "format": "submission",
+      "area": {
+        "scope": "national",
+        "label": "地域制限なし",
+        "prefectures": [],
+        "note": ""
+      },
+      "venue": null,
+      "onlineTool": null,
+      "summary": "富士山にあてた年賀状を募集。",
+      "tags": [],
+      "url": "https://compe.japandesign.ne.jp/fujisan-e-kingashinnen-2027/"
     },
     {
       "id": "tokoron-jatcc-z-1-2027",
