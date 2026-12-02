@@ -1,6 +1,6 @@
 {
-  "lastSynced": "2026-12-01",
-  "lastSyncedAt": "2026-12-01T18:48:39+09:00",
+  "lastSynced": "2026-12-03",
+  "lastSyncedAt": "2026-12-03T01:40:25+09:00",
   "sources": [
     {
       "id": "qulii",
@@ -171,60 +171,6 @@
         "英語"
       ],
       "url": "https://www.afs.or.jp/goabroad/year-programs/"
-    },
-    {
-      "id": "tokoron-tankakenkyu-junior-2026",
-      "title": "第7回 短歌研究ジュニア賞",
-      "org": "株式会社短歌研究社",
-      "type": "コンテスト",
-      "audience": "幼・小・中・高校生限定 / 幼児・小学生・中学生・高校生",
-      "deadline": "2026年12月01日 (火) 作品提出・応募締切、必着",
-      "eventStart": null,
-      "eventEnd": null,
-      "applyStart": null,
-      "applyEnd": "2026-12-01",
-      "format": "submission",
-      "area": {
-        "scope": "national",
-        "label": "地域制限なし",
-        "prefectures": [],
-        "note": ""
-      },
-      "venue": null,
-      "onlineTool": null,
-      "summary": "未発表の短歌を募集。",
-      "tags": [
-        "短歌・俳句",
-        "研究発表"
-      ],
-      "url": "https://compe.japandesign.ne.jp/tankakenkyu-junior-2026/"
-    },
-    {
-      "id": "tokoron-k-manabonect-youtubekoshien-2026",
-      "title": "第9回 全国動画クリエイト甲子園",
-      "org": "カンコーマナボネクト株式会社",
-      "type": "コンテスト",
-      "audience": "中・高校生限定 / 全国の中学生・高校生",
-      "deadline": "2026年12月01日 (火) 事前登録締切、必着※動画受付締切:2026年12月10日(木)",
-      "eventStart": null,
-      "eventEnd": null,
-      "applyStart": null,
-      "applyEnd": "2026-12-01",
-      "format": "submission",
-      "area": {
-        "scope": "national",
-        "label": "地域制限なし",
-        "prefectures": [],
-        "note": ""
-      },
-      "venue": null,
-      "onlineTool": null,
-      "summary": "テーマにそった動画(テーマ: Grapp!)を募集。",
-      "tags": [
-        "映像制作",
-        "地域活動"
-      ],
-      "url": "https://compe.japandesign.ne.jp/k-manabonect-youtubekoshien-2026/"
     },
     {
       "id": "tokoron-media-universal-design-2026",
