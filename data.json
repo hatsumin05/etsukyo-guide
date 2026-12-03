@@ -1,6 +1,6 @@
 {
-  "lastSynced": "2026-12-03",
-  "lastSyncedAt": "2026-12-03T01:40:25+09:00",
+  "lastSynced": "2026-12-04",
+  "lastSyncedAt": "2026-12-04T05:57:20+09:00",
   "sources": [
     {
       "id": "qulii",
@@ -600,30 +600,6 @@
       "summary": "授業や課題で取り組んだ設計作品を募集。",
       "tags": [],
       "url": "https://compe.japandesign.ne.jp/roperope675-highschool-sekkei-2026/"
-    },
-    {
-      "id": "kikkake-8902",
-      "title": "【賞金最大500米ドル】日中韓協力事務局（TCS）日中韓フォトコンテスト作品募集！",
-      "org": "公式サイトを確認",
-      "type": "プログラム",
-      "audience": "中学生・高校生 対象",
-      "deadline": "応募締切 2027年1月4日",
-      "eventStart": null,
-      "eventEnd": null,
-      "applyStart": null,
-      "applyEnd": "2027-01-04",
-      "format": "online",
-      "area": {
-        "scope": "national",
-        "label": "地域制限なし",
-        "prefectures": [],
-        "note": ""
-      },
-      "venue": null,
-      "onlineTool": null,
-      "summary": "2026-11-27 最終更新日時 : 2026-11-27 きっかけ あなたの日常にある日本・中国・韓国の魅力を写真で伝えてみませんか？大賞には500米ドルの賞金が贈られます。 日中韓協力事務局（TCS）は、",
-      "tags": [],
-      "url": "https://kikkakeportal.com/2026/11/27/8902"
     },
     {
       "id": "tokoron-denkishimbun-photo-2027",
@@ -1858,6 +1834,33 @@
         "多文化交流"
       ],
       "url": "https://compe.japandesign.ne.jp/kyoto-bungaku-2027/"
+    },
+    {
+      "id": "tokoron-ktpj-hoshinohaiku-2027",
+      "title": "第8回 星の俳句コンテスト",
+      "org": "天の川・交野ヶ原プロジェクト実行委員会",
+      "type": "コンテスト",
+      "audience": "参加資格の制限なし",
+      "deadline": "2027年05月31日 (月) 作品提出・応募締切、必着※郵送の場合は、消印有効",
+      "eventStart": null,
+      "eventEnd": null,
+      "applyStart": null,
+      "applyEnd": "2027-05-31",
+      "format": "submission",
+      "area": {
+        "scope": "national",
+        "label": "地域制限なし",
+        "prefectures": [],
+        "note": ""
+      },
+      "venue": null,
+      "onlineTool": null,
+      "summary": "テーマにそった俳句(テーマ: 「星」「星にまつわるもの」)を募集。",
+      "tags": [
+        "短歌・俳句",
+        "多文化交流"
+      ],
+      "url": "https://compe.japandesign.ne.jp/ktpj-hoshinohaiku-2027/"
     },
     {
       "id": "tokoron-komatsu-8882-2027",
