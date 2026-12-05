@@ -1,6 +1,6 @@
 {
-  "lastSynced": "2026-12-04",
-  "lastSyncedAt": "2026-12-04T19:36:08+09:00",
+  "lastSynced": "2026-12-05",
+  "lastSyncedAt": "2026-12-05T11:49:58+09:00",
   "sources": [
     {
       "id": "qulii",
@@ -171,86 +171,6 @@
         "英語"
       ],
       "url": "https://www.afs.or.jp/goabroad/year-programs/"
-    },
-    {
-      "id": "tokoron-media-universal-design-2026",
-      "title": "第20回 メディア・ユニバーサルデザインコンペティション",
-      "org": "全日本印刷工業組合連合会",
-      "type": "コンテスト",
-      "audience": "【一般の部】 プロ・アマ不問 【学生の部】 大学・短期大学・専門学校・高等学校に在籍している学生・生徒",
-      "deadline": "2026年12月04日 (金) 作品提出・応募締切、必着※郵送の場合は、消印有効",
-      "eventStart": null,
-      "eventEnd": null,
-      "applyStart": null,
-      "applyEnd": "2026-12-04",
-      "format": "submission",
-      "area": {
-        "scope": "national",
-        "label": "地域制限なし",
-        "prefectures": [],
-        "note": ""
-      },
-      "venue": null,
-      "onlineTool": null,
-      "summary": "すべての人に優しいユニバーサルデザインのアイデアを募集。",
-      "tags": [
-        "デザイン"
-      ],
-      "url": "https://compe.japandesign.ne.jp/media-universal-design-2026/"
-    },
-    {
-      "id": "tokoron-osaka-asunaro-2026",
-      "title": "第36回 「あすなろ夢建築」 大阪府公共建築設計コンクール",
-      "org": "大阪府、公益社団法人 大阪府建築士会、大阪府住宅供給公社",
-      "type": "コンテスト",
-      "audience": "高校生、学生限定 / 大阪府内に所在する学校のうち、学校教育法の規定による工業高等学校(工科高等学校)・短期大学・工業高等専門学校・専修学校・各種学校…",
-      "deadline": "2026年12月04日 (金) 事前登録締切、17:00必着※作品受付:2027年1月4日(月)~1月12日(火)",
-      "eventStart": null,
-      "eventEnd": null,
-      "applyStart": null,
-      "applyEnd": "2026-12-04",
-      "format": "submission",
-      "area": {
-        "scope": "regional",
-        "label": "大阪府",
-        "prefectures": [
-          "大阪府"
-        ],
-        "note": "大阪府内に所在する学校のうち、学校教育法の規定による工業高等学校(工科高等学校)・短期大学・工業高等専門学校・専修学校・各種学校および、職業能力開発促進法に基づく高等職業技術専門校の建築関連学科(建築"
-      },
-      "venue": null,
-      "onlineTool": null,
-      "summary": "課題にそった未発表の設計提案(テーマ: 旅人を迎える空間)を募集。",
-      "tags": [
-        "建築"
-      ],
-      "url": "https://compe.japandesign.ne.jp/osaka-asunaro-2026/"
-    },
-    {
-      "id": "tokoron-matsue-herun-yomu-2026",
-      "title": "令和8年度 第41回 「小泉八雲をよむ」感想文・詩 作品コンクール",
-      "org": "島根県松江市、松江市教育委員会、一般社団法人 八雲会",
-      "type": "コンテスト",
-      "audience": "参加資格の制限なし",
-      "deadline": "2026年12月04日 (金) 作品提出・応募締切、必着",
-      "eventStart": null,
-      "eventEnd": null,
-      "applyStart": null,
-      "applyEnd": "2026-12-04",
-      "format": "submission",
-      "area": {
-        "scope": "national",
-        "label": "地域制限なし",
-        "prefectures": [],
-        "note": ""
-      },
-      "venue": null,
-      "onlineTool": null,
-      "summary": "小泉八雲作品を対象とする未発表の感想文または詩を募集。",
-      "tags": [
-        "文章・作文"
-      ],
-      "url": "https://compe.japandesign.ne.jp/matsue-herun-yomu-2026/"
     },
     {
       "id": "tokoron-kokoronouta-short-letter-2026",
@@ -600,6 +520,30 @@
       "summary": "授業や課題で取り組んだ設計作品を募集。",
       "tags": [],
       "url": "https://compe.japandesign.ne.jp/roperope675-highschool-sekkei-2026/"
+    },
+    {
+      "id": "kikkake-8902",
+      "title": "【賞金最大500米ドル】日中韓協力事務局（TCS）日中韓フォトコンテスト作品募集！",
+      "org": "公式サイトを確認",
+      "type": "プログラム",
+      "audience": "中学生・高校生 対象",
+      "deadline": "応募締切 2027年1月4日",
+      "eventStart": null,
+      "eventEnd": null,
+      "applyStart": null,
+      "applyEnd": "2027-01-04",
+      "format": "online",
+      "area": {
+        "scope": "national",
+        "label": "地域制限なし",
+        "prefectures": [],
+        "note": ""
+      },
+      "venue": null,
+      "onlineTool": null,
+      "summary": "2026-11-27 最終更新日時 : 2026-11-27 きっかけ あなたの日常にある日本・中国・韓国の魅力を写真で伝えてみませんか？大賞には500米ドルの賞金が贈られます。 日中韓協力事務局（TCS）は、",
+      "tags": [],
+      "url": "https://kikkakeportal.com/2026/11/27/8902"
     },
     {
       "id": "tokoron-denkishimbun-photo-2027",
