@@ -1,6 +1,6 @@
 {
-  "lastSynced": "2026-12-06",
-  "lastSyncedAt": "2026-12-06T11:12:10+09:00",
+  "lastSynced": "2026-12-07",
+  "lastSyncedAt": "2026-12-07T11:23:22+09:00",
   "sources": [
     {
       "id": "qulii",
@@ -498,30 +498,6 @@
       "url": "https://compe.japandesign.ne.jp/isesaki-meisen-design-2026/"
     },
     {
-      "id": "tokoron-roperope675-highschool-sekkei-2026",
-      "title": "高校生設計競技 2026-27",
-      "org": "建築競技会",
-      "type": "コンテスト",
-      "audience": "高校生限定 / 2026年4月現在、関東の工業高等学校等在籍の生徒",
-      "deadline": "2026年12月31日 (木) 作品提出・応募締切、必着",
-      "eventStart": null,
-      "eventEnd": null,
-      "applyStart": null,
-      "applyEnd": "2026-12-31",
-      "format": "submission",
-      "area": {
-        "scope": "national",
-        "label": "地域制限なし",
-        "prefectures": [],
-        "note": ""
-      },
-      "venue": null,
-      "onlineTool": null,
-      "summary": "授業や課題で取り組んだ設計作品を募集。",
-      "tags": [],
-      "url": "https://compe.japandesign.ne.jp/roperope675-highschool-sekkei-2026/"
-    },
-    {
       "id": "kikkake-8902",
       "title": "【賞金最大500米ドル】日中韓協力事務局（TCS）日中韓フォトコンテスト作品募集！",
       "org": "公式サイトを確認",
@@ -948,6 +924,30 @@
       "url": "https://kikkakeportal.com/2024/10/20/4938"
     },
     {
+      "id": "tokoron-roperope675-highschool-sekkei-2026",
+      "title": "高校生設計競技 2026-27",
+      "org": "建築競技会",
+      "type": "コンテスト",
+      "audience": "高校生限定 / 2026年4月現在、関東の工業高等学校等在籍の生徒",
+      "deadline": "2027年01月13日 (水) 作品提出・応募締切、必着",
+      "eventStart": null,
+      "eventEnd": null,
+      "applyStart": null,
+      "applyEnd": "2027-01-13",
+      "format": "submission",
+      "area": {
+        "scope": "national",
+        "label": "地域制限なし",
+        "prefectures": [],
+        "note": ""
+      },
+      "venue": null,
+      "onlineTool": null,
+      "summary": "授業や課題で取り組んだ設計作品を募集。",
+      "tags": [],
+      "url": "https://compe.japandesign.ne.jp/roperope675-highschool-sekkei-2026/"
+    },
+    {
       "id": "tokoron-jalc-design-2027",
       "title": "第53回 全国造園デザインコンクール 住宅庭園部門・街区公園部門・商業施設部門・実習作品部門",
       "org": "一般社団法人 日本造園建設業協会 共催:一般社団法人 ランドスケープコンサルタンツ協会",
@@ -1129,6 +1129,32 @@
         "デザイン"
       ],
       "url": "https://compe.japandesign.ne.jp/sasaki-icenet-truck-design-2027/"
+    },
+    {
+      "id": "tokoron-soo-yoshii-junji-2027",
+      "title": "第44回 吉井淳二記念大賞展",
+      "org": "鹿児島県曽於市、曽於市教育委員会",
+      "type": "コンテスト",
+      "audience": "参加資格の制限なし",
+      "deadline": "2027年01月17日 (日) 作品提出・応募締切、17:00必着",
+      "eventStart": null,
+      "eventEnd": null,
+      "applyStart": null,
+      "applyEnd": "2027-01-17",
+      "format": "submission",
+      "area": {
+        "scope": "national",
+        "label": "地域制限なし",
+        "prefectures": [],
+        "note": ""
+      },
+      "venue": null,
+      "onlineTool": null,
+      "summary": "未発表の絵画を募集。",
+      "tags": [
+        "アート"
+      ],
+      "url": "https://compe.japandesign.ne.jp/soo-yoshii-junji-2027/"
     },
     {
       "id": "tokoron-rikokei-ronbun-2027",
