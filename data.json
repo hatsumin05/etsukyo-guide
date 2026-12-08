@@ -1,6 +1,6 @@
 {
-  "lastSynced": "2026-12-07",
-  "lastSyncedAt": "2026-12-07T11:23:22+09:00",
+  "lastSynced": "2026-12-08",
+  "lastSyncedAt": "2026-12-08T16:02:06+09:00",
   "sources": [
     {
       "id": "qulii",
@@ -171,32 +171,6 @@
         "英語"
       ],
       "url": "https://www.afs.or.jp/goabroad/year-programs/"
-    },
-    {
-      "id": "tokoron-kokoronouta-short-letter-2026",
-      "title": "令和8年度 10代のための「ありがとう」のショートレター募集",
-      "org": "島根県",
-      "type": "コンテスト",
-      "audience": "10~19歳の方(応募時)",
-      "deadline": "2026年12月07日 (月) 作品提出・応募締切、必着",
-      "eventStart": null,
-      "eventEnd": null,
-      "applyStart": null,
-      "applyEnd": "2026-12-07",
-      "format": "submission",
-      "area": {
-        "scope": "national",
-        "label": "地域制限なし",
-        "prefectures": [],
-        "note": ""
-      },
-      "venue": null,
-      "onlineTool": null,
-      "summary": "10代のための「ありがとう」のショートレターを募集。",
-      "tags": [
-        "文章・作文"
-      ],
-      "url": "https://compe.japandesign.ne.jp/kokoronouta-short-letter-2026/"
     },
     {
       "id": "kikkake-8813",
@@ -1131,6 +1105,34 @@
       "url": "https://compe.japandesign.ne.jp/sasaki-icenet-truck-design-2027/"
     },
     {
+      "id": "tokoron-mhlw-kenketsugo-2027",
+      "title": "令和8年度 「献血普及啓発ボランティア活動発表会」作品募集",
+      "org": "厚生労働省、日本赤十字社",
+      "type": "コンテスト",
+      "audience": "小・中・高校生、学生限定 / 日本国内の小学生・中学生・高校生・大学生等",
+      "deadline": "2027年01月15日 (金) 作品提出・応募締切、必着※郵送の場合は、消印有効",
+      "eventStart": null,
+      "eventEnd": null,
+      "applyStart": null,
+      "applyEnd": "2027-01-15",
+      "format": "submission",
+      "area": {
+        "scope": "national",
+        "label": "地域制限なし",
+        "prefectures": [],
+        "note": ""
+      },
+      "venue": null,
+      "onlineTool": null,
+      "summary": "若年層の献血への関心を高める広報となるような作品を募集。",
+      "tags": [
+        "プレゼン",
+        "社会科学",
+        "ボランティア"
+      ],
+      "url": "https://compe.japandesign.ne.jp/mhlw-kenketsugo-2027/"
+    },
+    {
       "id": "tokoron-soo-yoshii-junji-2027",
       "title": "第44回 吉井淳二記念大賞展",
       "org": "鹿児島県曽於市、曽於市教育委員会",
@@ -1486,6 +1488,33 @@
       "url": "https://compe.japandesign.ne.jp/shirotori-garden-haiku-14-2027/"
     },
     {
+      "id": "tokoron-agrinews-gakusei-photo-2027",
+      "title": "第3回 日本農業新聞 学生写真コンテスト 後期",
+      "org": "株式会社日本農業新聞",
+      "type": "コンテスト",
+      "audience": "小・中・高校生、学生限定 / ●全国の小学生・中学生・高校生、大学・農業大学校に通う学生 ●受賞時に顔写真付きで紙面等で紹介することが可能な方",
+      "deadline": "2027年01月31日 (日) 作品提出・応募締切、必着",
+      "eventStart": null,
+      "eventEnd": null,
+      "applyStart": null,
+      "applyEnd": "2027-01-31",
+      "format": "submission",
+      "area": {
+        "scope": "national",
+        "label": "地域制限なし",
+        "prefectures": [],
+        "note": ""
+      },
+      "venue": null,
+      "onlineTool": null,
+      "summary": "テーマにそった写真(テーマ: 農業イケてる！)を募集。",
+      "tags": [
+        "写真",
+        "自然科学"
+      ],
+      "url": "https://compe.japandesign.ne.jp/agrinews-gakusei-photo-2027/"
+    },
+    {
       "id": "tokoron-kochi-otepia-tanshi-bungaku-2027",
       "title": "第51回 高知県短詩型文学賞",
       "org": "高知県短詩型文学賞運営委員会",
@@ -1723,6 +1752,33 @@
         "文章・作文"
       ],
       "url": "https://compe.japandesign.ne.jp/ikedakatsumi-award-2027/"
+    },
+    {
+      "id": "tokoron-itoen-shinhaiku-2027",
+      "title": "第38回 伊藤園お～いお茶 新俳句大賞 作品募集",
+      "org": "伊藤園新俳句大賞実行委員会",
+      "type": "コンテスト",
+      "audience": "参加資格の制限なし",
+      "deadline": "2027年02月28日 (日) 作品提出・応募締切、当日消印/送信有効※団体応募は、2027年2月15日(月)必着",
+      "eventStart": null,
+      "eventEnd": null,
+      "applyStart": null,
+      "applyEnd": "2027-02-28",
+      "format": "submission",
+      "area": {
+        "scope": "national",
+        "label": "地域制限なし",
+        "prefectures": [],
+        "note": ""
+      },
+      "venue": null,
+      "onlineTool": null,
+      "summary": "本人が創作した未発表の俳句を募集。",
+      "tags": [
+        "短歌・俳句",
+        "文章・作文"
+      ],
+      "url": "https://compe.japandesign.ne.jp/itoen-shinhaiku-2027/"
     },
     {
       "id": "tokoron-adobe-odyssey-2027",
