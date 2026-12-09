@@ -1,6 +1,6 @@
 {
-  "lastSynced": "2026-12-08",
-  "lastSyncedAt": "2026-12-08T16:02:06+09:00",
+  "lastSynced": "2026-12-09",
+  "lastSyncedAt": "2026-12-09T14:24:43+09:00",
   "sources": [
     {
       "id": "qulii",
@@ -198,6 +198,30 @@
         "社会科学"
       ],
       "url": "https://kikkakeportal.com/2026/11/14/8813"
+    },
+    {
+      "id": "kikkake-4934",
+      "title": "太宰治賞作品募集(詳細はここをクリック)｜未発表小説を募集、受賞作に副賞100万円",
+      "org": "公式サイトを確認",
+      "type": "コンテスト",
+      "audience": "中学生・高校生 対象",
+      "deadline": "応募締切 2026年12月10日",
+      "eventStart": null,
+      "eventEnd": null,
+      "applyStart": null,
+      "applyEnd": "2026-12-10",
+      "format": "submission",
+      "area": {
+        "scope": "national",
+        "label": "地域制限なし",
+        "prefectures": [],
+        "note": ""
+      },
+      "venue": null,
+      "onlineTool": null,
+      "summary": "詳細は公式サイトをご確認ください。",
+      "tags": [],
+      "url": "https://kikkakeportal.com/2024/10/20/4934"
     },
     {
       "id": "tokoron-kccollege-it-app-2026",
@@ -1808,6 +1832,54 @@
       "url": "https://compe.japandesign.ne.jp/adobe-odyssey-2027/"
     },
     {
+      "id": "kikkake-4954",
+      "title": "すばる文学賞｜集英社の月刊文芸誌「すばる」｜集英社「第51回すばる文学賞」未発表小説を募集、副賞100万円",
+      "org": "公式サイトを確認",
+      "type": "コンテスト",
+      "audience": "中学生・高校生 対象",
+      "deadline": "応募締切 2027年3月31日",
+      "eventStart": null,
+      "eventEnd": null,
+      "applyStart": null,
+      "applyEnd": "2027-03-31",
+      "format": "submission",
+      "area": {
+        "scope": "national",
+        "label": "地域制限なし",
+        "prefectures": [],
+        "note": ""
+      },
+      "venue": null,
+      "onlineTool": null,
+      "summary": "詳細は公式サイトをご確認ください。",
+      "tags": [],
+      "url": "https://kikkakeportal.com/2024/10/21/4954"
+    },
+    {
+      "id": "kikkake-4946",
+      "title": "新潮新人賞｜特製万年筆と副賞50万円、未発表小説を募集",
+      "org": "公式サイトを確認",
+      "type": "コンテスト",
+      "audience": "中学生・高校生 対象",
+      "deadline": "応募締切 2027年3月31日",
+      "eventStart": null,
+      "eventEnd": null,
+      "applyStart": null,
+      "applyEnd": "2027-03-31",
+      "format": "submission",
+      "area": {
+        "scope": "national",
+        "label": "地域制限なし",
+        "prefectures": [],
+        "note": ""
+      },
+      "venue": null,
+      "onlineTool": null,
+      "summary": "新潮社の「新潮新人賞」は、未発表の小説を対象とする文学賞です。第59回は、正賞の特製万年筆に加えて副賞50万円が贈られます。",
+      "tags": [],
+      "url": "https://kikkakeportal.com/2024/10/21/4946"
+    },
+    {
       "id": "tokoron-ict-student-essay-2026",
       "title": "第8回 一般社団法人ICTマネジメント研究会 懸賞論文アワード",
       "org": "一般社団法人ICTマネジメント研究会",
@@ -1833,6 +1905,30 @@
         "研究発表"
       ],
       "url": "https://compe.japandesign.ne.jp/ict-student-essay-2026/"
+    },
+    {
+      "id": "kikkake-4949",
+      "title": "文藝賞｜未発表小説を公募、受賞作に賞金50万円",
+      "org": "公式サイトを確認",
+      "type": "コンテスト",
+      "audience": "中学生・高校生 対象",
+      "deadline": "応募締切 2027年3月31日",
+      "eventStart": null,
+      "eventEnd": null,
+      "applyStart": null,
+      "applyEnd": "2027-03-31",
+      "format": "submission",
+      "area": {
+        "scope": "national",
+        "label": "地域制限なし",
+        "prefectures": [],
+        "note": ""
+      },
+      "venue": null,
+      "onlineTool": null,
+      "summary": "詳細は公式サイトをご確認ください。",
+      "tags": [],
+      "url": "https://kikkakeportal.com/2024/10/21/4949"
     },
     {
       "id": "tokoron-kyoto-bungaku-2027",
