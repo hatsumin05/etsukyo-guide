@@ -1,6 +1,6 @@
 {
-  "lastSynced": "2026-12-09",
-  "lastSyncedAt": "2026-12-09T14:24:43+09:00",
+  "lastSynced": "2026-12-10",
+  "lastSyncedAt": "2026-12-10T18:18:24+09:00",
   "sources": [
     {
       "id": "qulii",
@@ -171,33 +171,6 @@
         "英語"
       ],
       "url": "https://www.afs.or.jp/goabroad/year-programs/"
-    },
-    {
-      "id": "kikkake-8813",
-      "title": "【12/12開催・参加無料】日本のユネスコ加盟75周年記念イベント「2023年ユネスコ教育勧告を読み解く」",
-      "org": "公式サイトを確認",
-      "type": "イベント",
-      "audience": "小学生・中学生 対象",
-      "deadline": "応募締切 2026年12月9日",
-      "eventStart": null,
-      "eventEnd": null,
-      "applyStart": null,
-      "applyEnd": "2026-12-09",
-      "format": "onsite",
-      "area": {
-        "scope": "national",
-        "label": "地域制限なし",
-        "prefectures": [],
-        "note": ""
-      },
-      "venue": null,
-      "onlineTool": null,
-      "summary": "～多様な教育実践との接合点を考える～ 教育を通じて、平和で公正、そして持続可能な未来をどのように実現できるのでしょうか。 2026年12月12日（土）、聖心女子大学にて、",
-      "tags": [
-        "多文化交流",
-        "社会科学"
-      ],
-      "url": "https://kikkakeportal.com/2026/11/14/8813"
     },
     {
       "id": "kikkake-4934",
@@ -1645,6 +1618,33 @@
         "写真"
       ],
       "url": "https://compe.japandesign.ne.jp/sha-bunkyo-photo-2027/"
+    },
+    {
+      "id": "tokoron-epson-photo-2027",
+      "title": "エプソンフォトグランプリ2026-2027",
+      "org": "エプソンジャパン株式会社",
+      "type": "コンテスト",
+      "audience": "日本国内在住の方",
+      "deadline": "2027年02月15日 (月) 作品提出・応募締切、当日消印・宅配受付有効",
+      "eventStart": null,
+      "eventEnd": null,
+      "applyStart": null,
+      "applyEnd": "2027-02-15",
+      "format": "submission",
+      "area": {
+        "scope": "national",
+        "label": "地域制限なし",
+        "prefectures": [],
+        "note": ""
+      },
+      "venue": null,
+      "onlineTool": null,
+      "summary": "『エプソンフォトグランプリ』は2006年に始まり、インクジェットプリント作品を対象とした写真コンテストとして広く支持されてきました。写真の表現力に加え、撮影からプリントまでの総合力が評価されるコンテストです。 今回は「ネ",
+      "tags": [
+        "写真",
+        "建築"
+      ],
+      "url": "https://compe.japandesign.ne.jp/epson-photo-2027/"
     },
     {
       "id": "tokoron-fukui-sam-2027",
