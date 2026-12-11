@@ -1,6 +1,6 @@
 {
-  "lastSynced": "2026-12-10",
-  "lastSyncedAt": "2026-12-10T18:18:24+09:00",
+  "lastSynced": "2026-12-11",
+  "lastSyncedAt": "2026-12-11T19:50:48+09:00",
   "sources": [
     {
       "id": "qulii",
@@ -173,30 +173,6 @@
       "url": "https://www.afs.or.jp/goabroad/year-programs/"
     },
     {
-      "id": "kikkake-4934",
-      "title": "太宰治賞作品募集(詳細はここをクリック)｜未発表小説を募集、受賞作に副賞100万円",
-      "org": "公式サイトを確認",
-      "type": "コンテスト",
-      "audience": "中学生・高校生 対象",
-      "deadline": "応募締切 2026年12月10日",
-      "eventStart": null,
-      "eventEnd": null,
-      "applyStart": null,
-      "applyEnd": "2026-12-10",
-      "format": "submission",
-      "area": {
-        "scope": "national",
-        "label": "地域制限なし",
-        "prefectures": [],
-        "note": ""
-      },
-      "venue": null,
-      "onlineTool": null,
-      "summary": "詳細は公式サイトをご確認ください。",
-      "tags": [],
-      "url": "https://kikkakeportal.com/2024/10/20/4934"
-    },
-    {
       "id": "tokoron-kccollege-it-app-2026",
       "title": "第10回 アーツカレッジ 高校生ITアプリアイデアコンテスト",
       "org": "学校法人 情報文化学園 アーツカレッジヨコハマ、アーツカレッジ高校生ITアプリアイデアコンテスト審査委員会",
@@ -221,6 +197,33 @@
         "プログラミング"
       ],
       "url": "https://compe.japandesign.ne.jp/kccollege-it-app-2026/"
+    },
+    {
+      "id": "kikkake-5209",
+      "title": "【交通費支給】WWFジャパンの仕事にふれる！中高生向け再生可能エネルギーワークショップ",
+      "org": "公式サイトを確認",
+      "type": "プログラム",
+      "audience": "中学生・高校生 対象",
+      "deadline": "応募締切 2026年12月14日",
+      "eventStart": null,
+      "eventEnd": null,
+      "applyStart": null,
+      "applyEnd": "2026-12-14",
+      "format": "onsite",
+      "area": {
+        "scope": "national",
+        "label": "地域制限なし",
+        "prefectures": [],
+        "note": ""
+      },
+      "venue": null,
+      "onlineTool": null,
+      "summary": "世界100カ国以上で活動する国際環境NGO「WWF」の仕事にふれ、地球温暖化や再生可能エネルギーについて学んでみませんか？ WWFジャパンでは、全国の中学生・高校生を対象とした環境ワークショップを東京・品川で開催します。",
+      "tags": [
+        "多文化交流",
+        "社会科学"
+      ],
+      "url": "https://kikkakeportal.com/2024/11/15/5209"
     },
     {
       "id": "kikkake-1626",
@@ -1154,6 +1157,32 @@
         "アート"
       ],
       "url": "https://compe.japandesign.ne.jp/soo-yoshii-junji-2027/"
+    },
+    {
+      "id": "kikkake-8988",
+      "title": "【1/24開催・参加無料】「“水”から考える ひと・社会・未来」ユネスコ日本ユース・セミナー｜東京・オンライン",
+      "org": "公式サイトを確認",
+      "type": "プログラム",
+      "audience": "中学生・高校生 対象",
+      "deadline": "応募締切 2027年1月21日",
+      "eventStart": null,
+      "eventEnd": null,
+      "applyStart": null,
+      "applyEnd": "2027-01-21",
+      "format": "unknown",
+      "area": {
+        "scope": "national",
+        "label": "地域制限なし",
+        "prefectures": [],
+        "note": ""
+      },
+      "venue": null,
+      "onlineTool": null,
+      "summary": "詳細は公式サイトをご確認ください。",
+      "tags": [
+        "多文化交流"
+      ],
+      "url": "https://kikkakeportal.com/2026/12/11/8988"
     },
     {
       "id": "tokoron-rikokei-ronbun-2027",
