@@ -1,6 +1,6 @@
 {
-  "lastSynced": "2026-12-11",
-  "lastSyncedAt": "2026-12-11T19:50:48+09:00",
+  "lastSynced": "2026-12-12",
+  "lastSyncedAt": "2026-12-12T19:55:34+09:00",
   "sources": [
     {
       "id": "qulii",
@@ -171,32 +171,6 @@
         "英語"
       ],
       "url": "https://www.afs.or.jp/goabroad/year-programs/"
-    },
-    {
-      "id": "tokoron-kccollege-it-app-2026",
-      "title": "第10回 アーツカレッジ 高校生ITアプリアイデアコンテスト",
-      "org": "学校法人 情報文化学園 アーツカレッジヨコハマ、アーツカレッジ高校生ITアプリアイデアコンテスト審査委員会",
-      "type": "コンテスト",
-      "audience": "高校生限定 / 神奈川・静岡・山梨・東京の高校に通学する高校生に限る",
-      "deadline": "2026年12月11日 (金) 作品提出・応募締切、必着",
-      "eventStart": null,
-      "eventEnd": null,
-      "applyStart": null,
-      "applyEnd": "2026-12-11",
-      "format": "submission",
-      "area": {
-        "scope": "national",
-        "label": "地域制限なし",
-        "prefectures": [],
-        "note": ""
-      },
-      "venue": null,
-      "onlineTool": null,
-      "summary": "スマートフォンやタブレットで動作する、オリジナルのアプリケーションの企画概要書(テーマ: 自分が住んでいる、または高校がある市区町村または都道府県の課題を解決するアプリ)",
-      "tags": [
-        "プログラミング"
-      ],
-      "url": "https://compe.japandesign.ne.jp/kccollege-it-app-2026/"
     },
     {
       "id": "kikkake-5209",
