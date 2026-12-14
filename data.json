@@ -1,6 +1,6 @@
 {
-  "lastSynced": "2026-12-13",
-  "lastSyncedAt": "2026-12-13T18:02:07+09:00",
+  "lastSynced": "2026-12-14",
+  "lastSyncedAt": "2026-12-14T18:26:19+09:00",
   "sources": [
     {
       "id": "qulii",
@@ -1486,6 +1486,32 @@
         "建築"
       ],
       "url": "https://compe.japandesign.ne.jp/shirotori-garden-haiku-14-2027/"
+    },
+    {
+      "id": "tokoron-taiwa-asao-2027",
+      "title": "第28回 原阿佐緒賞 短歌募集",
+      "org": "宮城県大和町、大和町教育委員会",
+      "type": "コンテスト",
+      "audience": "日本国内在住で中学生以上の方",
+      "deadline": "2027年01月31日 (日) 作品提出・応募締切、必着※郵送の場合は、消印有効",
+      "eventStart": null,
+      "eventEnd": null,
+      "applyStart": null,
+      "applyEnd": "2027-01-31",
+      "format": "submission",
+      "area": {
+        "scope": "national",
+        "label": "地域制限なし",
+        "prefectures": [],
+        "note": ""
+      },
+      "venue": null,
+      "onlineTool": null,
+      "summary": "応募者本人が作成した未発表の短歌を募集。",
+      "tags": [
+        "短歌・俳句"
+      ],
+      "url": "https://compe.japandesign.ne.jp/taiwa-asao-2027/"
     },
     {
       "id": "tokoron-agrinews-gakusei-photo-2027",
