@@ -1,6 +1,6 @@
 {
-  "lastSynced": "2026-12-14",
-  "lastSyncedAt": "2026-12-14T18:26:19+09:00",
+  "lastSynced": "2026-12-16",
+  "lastSyncedAt": "2026-12-16T00:20:53+09:00",
   "sources": [
     {
       "id": "qulii",
@@ -173,33 +173,6 @@
       "url": "https://www.afs.or.jp/goabroad/year-programs/"
     },
     {
-      "id": "kikkake-5209",
-      "title": "【交通費支給】WWFジャパンの仕事にふれる！中高生向け再生可能エネルギーワークショップ",
-      "org": "公式サイトを確認",
-      "type": "プログラム",
-      "audience": "中学生・高校生 対象",
-      "deadline": "応募締切 2026年12月14日",
-      "eventStart": null,
-      "eventEnd": null,
-      "applyStart": null,
-      "applyEnd": "2026-12-14",
-      "format": "onsite",
-      "area": {
-        "scope": "national",
-        "label": "地域制限なし",
-        "prefectures": [],
-        "note": ""
-      },
-      "venue": null,
-      "onlineTool": null,
-      "summary": "世界100カ国以上で活動する国際環境NGO「WWF」の仕事にふれ、地球温暖化や再生可能エネルギーについて学んでみませんか？ WWFジャパンでは、全国の中学生・高校生を対象とした環境ワークショップを東京・品川で開催します。",
-      "tags": [
-        "多文化交流",
-        "社会科学"
-      ],
-      "url": "https://kikkakeportal.com/2024/11/15/5209"
-    },
-    {
       "id": "kikkake-1626",
       "title": "無料でデンマークへ！アンデルセン公園きりがみコンクール募集",
       "org": "公式サイトを確認",
@@ -286,6 +259,34 @@
         "社会科学"
       ],
       "url": "https://compe.japandesign.ne.jp/ajaps-chibaken-photo-2026/"
+    },
+    {
+      "id": "kikkake-9105",
+      "title": "国連オンライン研修 United Nations Young Leaders Online Training Programme",
+      "org": "公式サイトを確認",
+      "type": "プログラム",
+      "audience": "高校生・大学生 対象",
+      "deadline": "応募締切 2026年12月24日",
+      "eventStart": null,
+      "eventEnd": null,
+      "applyStart": null,
+      "applyEnd": "2026-12-24",
+      "format": "online",
+      "area": {
+        "scope": "national",
+        "label": "地域制限なし",
+        "prefectures": [],
+        "note": ""
+      },
+      "venue": null,
+      "onlineTool": null,
+      "summary": "国連訓練調査研究所（UNITAR）の「United Nations Young Leaders Online Training Programme」は、国連や多国間外交、SDGs、交渉スキルを英語で学ぶ4週間のオンライン研修です。",
+      "tags": [
+        "英語",
+        "自然科学",
+        "社会科学"
+      ],
+      "url": "https://kikkakeportal.com/2026/12/15/9105"
     },
     {
       "id": "tokoron-nippon-monodzukuri-design-award-2026",
@@ -1541,6 +1542,32 @@
       "url": "https://compe.japandesign.ne.jp/agrinews-gakusei-photo-2027/"
     },
     {
+      "id": "tokoron-enoniwa-anime-2027",
+      "title": "第4回 えのにわアニメコンテスト",
+      "org": "えのにわ",
+      "type": "コンテスト",
+      "audience": "中・高校生限定 / 募集概要すべてに同意した日本国内外に在住の中学生・高校生",
+      "deadline": "2027年01月31日 (日) 作品提出・応募締切、必着",
+      "eventStart": null,
+      "eventEnd": null,
+      "applyStart": null,
+      "applyEnd": "2027-01-31",
+      "format": "submission",
+      "area": {
+        "scope": "national",
+        "label": "地域制限なし",
+        "prefectures": [],
+        "note": ""
+      },
+      "venue": null,
+      "onlineTool": null,
+      "summary": "テーマにそったアニメーション作品(テーマ: 冷たい)を募集。",
+      "tags": [
+        "映像制作"
+      ],
+      "url": "https://compe.japandesign.ne.jp/enoniwa-anime-2027/"
+    },
+    {
       "id": "tokoron-kochi-otepia-tanshi-bungaku-2027",
       "title": "第51回 高知県短詩型文学賞",
       "org": "高知県短詩型文学賞運営委員会",
@@ -1754,6 +1781,34 @@
       "url": "https://compe.japandesign.ne.jp/potatochips-art-move-2027/"
     },
     {
+      "id": "tokoron-shodo-performance-keyvisual-2027",
+      "title": "第20回 書道パフォーマンス甲子園 キービジュアルコンテスト",
+      "org": "書道パフォーマンス甲子園実行委員会",
+      "type": "コンテスト",
+      "audience": "高校生限定 / 2026年度に高校1・2年生(中等教育学校4・5年生)であること",
+      "deadline": "2027年02月22日 (月) 作品提出・応募締切、17:00必着",
+      "eventStart": null,
+      "eventEnd": null,
+      "applyStart": null,
+      "applyEnd": "2027-02-22",
+      "format": "submission",
+      "area": {
+        "scope": "national",
+        "label": "地域制限なし",
+        "prefectures": [],
+        "note": ""
+      },
+      "venue": null,
+      "onlineTool": null,
+      "summary": "「第20回 書道パフォーマンス甲子園」をPRするキービジュアルを募集。",
+      "tags": [
+        "文章・作文",
+        "デザイン",
+        "マーケティング"
+      ],
+      "url": "https://compe.japandesign.ne.jp/shodo-performance-keyvisual-2027/"
+    },
+    {
       "id": "tokoron-sdgs-award-2027",
       "title": "#SASS2026「大学生による中高生のためのSDGs／サスティナビリティアワード」",
       "org": "#SASS2026実行委員会",
@@ -1779,6 +1834,32 @@
         "映像制作"
       ],
       "url": "https://compe.japandesign.ne.jp/sdgs-award-2027/"
+    },
+    {
+      "id": "tokoron-sangakusyashin-photo-student-2027",
+      "title": "2027 全日本山岳写真展 小中高生の作品募集",
+      "org": "全日本山岳写真協会",
+      "type": "コンテスト",
+      "audience": "小・中・高校生限定 / 応募時点で小中高生の方",
+      "deadline": "2027年02月26日 (金) 作品提出・応募締切、必着",
+      "eventStart": null,
+      "eventEnd": null,
+      "applyStart": null,
+      "applyEnd": "2027-02-26",
+      "format": "submission",
+      "area": {
+        "scope": "national",
+        "label": "地域制限なし",
+        "prefectures": [],
+        "note": ""
+      },
+      "venue": null,
+      "onlineTool": null,
+      "summary": "テーマにそった未発表の写真(テーマ: 自然の中で出会ったもの全般（山の風景、野生の動植物、等）)を募集。",
+      "tags": [
+        "写真"
+      ],
+      "url": "https://compe.japandesign.ne.jp/sangakusyashin-photo-student-2027/"
     },
     {
       "id": "tokoron-ikedakatsumi-award-2027",
