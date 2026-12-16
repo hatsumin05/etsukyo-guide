@@ -1,6 +1,6 @@
 {
   "lastSynced": "2026-12-16",
-  "lastSyncedAt": "2026-12-16T00:20:53+09:00",
+  "lastSyncedAt": "2026-12-16T18:28:56+09:00",
   "sources": [
     {
       "id": "qulii",
@@ -1940,6 +1940,33 @@
         "文章・作文"
       ],
       "url": "https://compe.japandesign.ne.jp/adobe-odyssey-2027/"
+    },
+    {
+      "id": "tokoron-international-poster-toyama-2027",
+      "title": "第15回 世界ポスタートリエンナーレトヤマ 2027",
+      "org": "富山県美術館",
+      "type": "コンテスト",
+      "audience": "【A・B部門】 不問 【U30+Student】 1または2の要件を満たす方 1. 30才以下(生年が1996年以降)の方 2.…",
+      "deadline": "2027年03月12日 (金) 作品提出・応募締切、18:00必着",
+      "eventStart": null,
+      "eventEnd": null,
+      "applyStart": null,
+      "applyEnd": "2027-03-12",
+      "format": "submission",
+      "area": {
+        "scope": "national",
+        "label": "地域制限なし",
+        "prefectures": [],
+        "note": ""
+      },
+      "venue": null,
+      "onlineTool": null,
+      "summary": "世界ポスタートリエンナーレトヤマ（IPT）は、世界から最新のポスターを公募し、審査・選抜する、国際公募展です。1985年の創設以来、3年に1度のトリエンナーレ方式で開催を続けており、現在ではデザインの世界で世界的に注目さ",
+      "tags": [
+        "デザイン",
+        "多文化交流"
+      ],
+      "url": "https://compe.japandesign.ne.jp/international-poster-toyama-2027/"
     },
     {
       "id": "kikkake-4954",
