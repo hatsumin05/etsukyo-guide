@@ -1,6 +1,6 @@
 {
-  "lastSynced": "2026-12-16",
-  "lastSyncedAt": "2026-12-16T18:28:56+09:00",
+  "lastSynced": "2026-12-17",
+  "lastSyncedAt": "2026-12-17T10:45:15+09:00",
   "sources": [
     {
       "id": "qulii",
@@ -611,34 +611,6 @@
         "地域活動"
       ],
       "url": "https://compe.japandesign.ne.jp/j-ecoclub-kabeshinbun-enikki-2027/"
-    },
-    {
-      "id": "tokoron-trident-highschool-design-2027",
-      "title": "全国高校生デザインコンテスト2026",
-      "org": "【キャラクターイラスト部門/建築・インテリア部門】 学校法人 河合塾学園 トライデント デザイン専門学校 【パッケージデザイン部門】 KABURIGUMA CO",
-      "type": "コンテスト",
-      "audience": "高校生限定 / 2026年4月現在、高校生の方(高等専修学校等を含む)",
-      "deadline": "2027年01月08日 (金) 作品提出・応募締切、消印有効※持参の場合は、校舎開館日9:00~18:00、もしくはオープンキャンパス開催日(公式ホームページ参照)受付",
-      "eventStart": null,
-      "eventEnd": null,
-      "applyStart": null,
-      "applyEnd": "2027-01-08",
-      "format": "submission",
-      "area": {
-        "scope": "national",
-        "label": "地域制限なし",
-        "prefectures": [],
-        "note": ""
-      },
-      "venue": null,
-      "onlineTool": null,
-      "summary": "テーマにそったデザインを募集。",
-      "tags": [
-        "デザイン",
-        "建築",
-        "アート"
-      ],
-      "url": "https://compe.japandesign.ne.jp/trident-highschool-design-2027/"
     },
     {
       "id": "tokoron-kashikoken-archaeological-photo-2027",
