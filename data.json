@@ -1,6 +1,6 @@
 {
-  "lastSynced": "2026-12-19",
-  "lastSyncedAt": "2026-12-19T09:14:27+09:00",
+  "lastSynced": "2026-12-20",
+  "lastSyncedAt": "2026-12-20T08:48:53+09:00",
   "sources": [
     {
       "id": "qulii",
@@ -173,39 +173,6 @@
       "url": "https://www.afs.or.jp/goabroad/year-programs/"
     },
     {
-      "id": "kikkake-1626",
-      "title": "無料でデンマークへ！アンデルセン公園きりがみコンクール募集",
-      "org": "公式サイトを確認",
-      "type": "プログラム",
-      "audience": "小学生・中学生 対象",
-      "deadline": "応募締切 2026年12月20日",
-      "eventStart": null,
-      "eventEnd": null,
-      "applyStart": null,
-      "applyEnd": "2026-12-20",
-      "format": "onsite",
-      "area": {
-        "scope": "national",
-        "label": "地域制限なし",
-        "prefectures": [],
-        "note": ""
-      },
-      "venue": {
-        "name": "海外",
-        "address": null,
-        "prefecture": null,
-        "country": "デンマーク"
-      },
-      "onlineTool": null,
-      "summary": "詳細は公式サイトをご確認ください。",
-      "tags": [
-        "留学",
-        "多文化交流",
-        "アート"
-      ],
-      "url": "https://kikkakeportal.com/2023/10/01/1626"
-    },
-    {
       "id": "tokoron-lumion3d-student-competition-2026",
       "title": "Lumion 学生コンペティション 2026",
       "org": "有限会社リビングCG",
@@ -259,85 +226,6 @@
         "社会科学"
       ],
       "url": "https://compe.japandesign.ne.jp/ajaps-chibaken-photo-2026/"
-    },
-    {
-      "id": "kikkake-9105",
-      "title": "国連オンライン研修 United Nations Young Leaders Online Training Programme",
-      "org": "公式サイトを確認",
-      "type": "プログラム",
-      "audience": "高校生・大学生 対象",
-      "deadline": "応募締切 2026年12月24日",
-      "eventStart": null,
-      "eventEnd": null,
-      "applyStart": null,
-      "applyEnd": "2026-12-24",
-      "format": "online",
-      "area": {
-        "scope": "national",
-        "label": "地域制限なし",
-        "prefectures": [],
-        "note": ""
-      },
-      "venue": null,
-      "onlineTool": null,
-      "summary": "国連訓練調査研究所（UNITAR）の「United Nations Young Leaders Online Training Programme」は、国連や多国間外交、SDGs、交渉スキルを英語で学ぶ4週間のオンライン研修です。",
-      "tags": [
-        "英語",
-        "自然科学",
-        "社会科学"
-      ],
-      "url": "https://kikkakeportal.com/2026/12/15/9105"
-    },
-    {
-      "id": "kikkake-8981",
-      "title": "東京大学「AI経営 寄付講座〜AI Business Insights 2027〜」学生無料・全10回オンライン",
-      "org": "公式サイトを確認",
-      "type": "プログラム",
-      "audience": "中学生・高校生 対象",
-      "deadline": "応募締切 2026年12月24日",
-      "eventStart": null,
-      "eventEnd": null,
-      "applyStart": null,
-      "applyEnd": "2026-12-24",
-      "format": "online",
-      "area": {
-        "scope": "national",
-        "label": "地域制限なし",
-        "prefectures": [],
-        "note": ""
-      },
-      "venue": null,
-      "onlineTool": null,
-      "summary": "東京大学松尾・岩澤研究室の「AI経営 寄付講座〜AI Business Insights 2027〜」は、AIを前提に事業や組織をどうつくり直すかを学ぶ全10回のオンライン講座です。中学生から大学院生までの学生は無料で、",
-      "tags": [
-        "自然科学",
-        "プログラミング"
-      ],
-      "url": "https://kikkakeportal.com/2026/12/17/8981"
-    },
-    {
-      "id": "kikkake-8849",
-      "title": "2027年度資生堂子ども財団奨学金｜高校生に年50万円を給付",
-      "org": "公式サイトを確認",
-      "type": "奨学金",
-      "audience": "高校生 対象",
-      "deadline": "応募締切 2026年12月25日",
-      "eventStart": null,
-      "eventEnd": null,
-      "applyStart": null,
-      "applyEnd": "2026-12-25",
-      "format": "onsite",
-      "area": {
-        "scope": "national",
-        "label": "地域制限なし",
-        "prefectures": [],
-        "note": ""
-      },
-      "venue": null,
-      "onlineTool": null,
-      "summary": "「資生堂子ども財団奨学金」は、社会的養護下で暮らし、大学・短期大学・専門学校への進学を目指す人に、年50万円を返済不要で給付する奨学金です。2027年春に高校を卒業予定の人などが対象で、応募締切は2026年12月25日です。",
-      "tags": [],
-      "url": "https://kikkakeportal.com/2026/12/18/8849"
     },
     {
       "id": "tokoron-nippon-monodzukuri-design-award-2026",
@@ -498,30 +386,6 @@
       "url": "https://compe.japandesign.ne.jp/isesaki-meisen-design-2026/"
     },
     {
-      "id": "kikkake-8902",
-      "title": "【賞金最大500米ドル】日中韓協力事務局（TCS）日中韓フォトコンテスト作品募集！",
-      "org": "公式サイトを確認",
-      "type": "プログラム",
-      "audience": "中学生・高校生 対象",
-      "deadline": "応募締切 2027年1月4日",
-      "eventStart": null,
-      "eventEnd": null,
-      "applyStart": null,
-      "applyEnd": "2027-01-04",
-      "format": "online",
-      "area": {
-        "scope": "national",
-        "label": "地域制限なし",
-        "prefectures": [],
-        "note": ""
-      },
-      "venue": null,
-      "onlineTool": null,
-      "summary": "2026-11-27 最終更新日時 : 2026-11-27 きっかけ あなたの日常にある日本・中国・韓国の魅力を写真で伝えてみませんか？大賞には500米ドルの賞金が贈られます。 日中韓協力事務局（TCS）は、",
-      "tags": [],
-      "url": "https://kikkakeportal.com/2026/11/27/8902"
-    },
-    {
       "id": "tokoron-denkishimbun-photo-2027",
       "title": "第73回 「電気のある生活」写真賞",
       "org": "電気新聞(一般社団法人 日本電気協会新聞部)",
@@ -602,38 +466,6 @@
         "研究発表"
       ],
       "url": "https://compe.japandesign.ne.jp/resas-edu-idea-connect-2027/"
-    },
-    {
-      "id": "kikkake-2043",
-      "title": "【英国留学5年間を支援】Tazaki財団2026年度奨学生募集｜高校生対象",
-      "org": "公式サイトを確認",
-      "type": "奨学金",
-      "audience": "高校生・大学生 対象",
-      "deadline": "応募締切 2027年1月8日",
-      "eventStart": null,
-      "eventEnd": null,
-      "applyStart": "2026-11-02",
-      "applyEnd": "2027-01-08",
-      "format": "onsite",
-      "area": {
-        "scope": "national",
-        "label": "地域制限なし",
-        "prefectures": [],
-        "note": ""
-      },
-      "venue": {
-        "name": "海外",
-        "address": null,
-        "prefecture": null,
-        "country": "イギリス"
-      },
-      "onlineTool": null,
-      "summary": "高校2年生からイギリスへ。パブリックスクール2年間＋英国大学3年間、原則5年間の留学を支援。 公益財団法人 Tazaki財団が、 2026年度（第11期生）奨学生 を募集します。 対象は、日本国内の高校に通う高校1年生。 選考後、",
-      "tags": [
-        "留学",
-        "多文化交流"
-      ],
-      "url": "https://kikkakeportal.com/2023/11/14/2043"
     },
     {
       "id": "tokoron-j-ecoclub-kabeshinbun-enikki-2027",
@@ -868,32 +700,6 @@
         "地域活動"
       ],
       "url": "https://compe.japandesign.ne.jp/tobe-etegami-2027/"
-    },
-    {
-      "id": "kikkake-4938",
-      "title": "東京創元社 創作SF短編賞募集",
-      "org": "公式サイトを確認",
-      "type": "コンテスト",
-      "audience": "中学生・高校生 対象",
-      "deadline": "応募締切 2027年1月12日",
-      "eventStart": null,
-      "eventEnd": null,
-      "applyStart": null,
-      "applyEnd": "2027-01-12",
-      "format": "submission",
-      "area": {
-        "scope": "national",
-        "label": "地域制限なし",
-        "prefectures": [],
-        "note": ""
-      },
-      "venue": null,
-      "onlineTool": null,
-      "summary": "詳細は公式サイトをご確認ください。",
-      "tags": [
-        "文章・作文"
-      ],
-      "url": "https://kikkakeportal.com/2024/10/20/4938"
     },
     {
       "id": "tokoron-roperope675-highschool-sekkei-2026",
@@ -1157,32 +963,6 @@
       "url": "https://compe.japandesign.ne.jp/soo-yoshii-junji-2027/"
     },
     {
-      "id": "kikkake-8988",
-      "title": "【1/24開催・参加無料】「“水”から考える ひと・社会・未来」ユネスコ日本ユース・セミナー｜東京・オンライン",
-      "org": "公式サイトを確認",
-      "type": "プログラム",
-      "audience": "中学生・高校生 対象",
-      "deadline": "応募締切 2027年1月21日",
-      "eventStart": null,
-      "eventEnd": null,
-      "applyStart": null,
-      "applyEnd": "2027-01-21",
-      "format": "unknown",
-      "area": {
-        "scope": "national",
-        "label": "地域制限なし",
-        "prefectures": [],
-        "note": ""
-      },
-      "venue": null,
-      "onlineTool": null,
-      "summary": "詳細は公式サイトをご確認ください。",
-      "tags": [
-        "多文化交流"
-      ],
-      "url": "https://kikkakeportal.com/2026/12/11/8988"
-    },
-    {
       "id": "tokoron-rikokei-ronbun-2027",
       "title": "第27回 理工系学生科学技術論文コンクール",
       "org": "株式会社日刊工業新聞社、モノづくり日本会議",
@@ -1397,39 +1177,6 @@
         "社会科学"
       ],
       "url": "https://compe.japandesign.ne.jp/abs-business-open-2027/"
-    },
-    {
-      "id": "kikkake-2381",
-      "title": "アメリカでバスケを！スラムダンク奨学金募集：高校生対象",
-      "org": "公式サイトを確認",
-      "type": "奨学金",
-      "audience": "高校生 対象",
-      "deadline": "応募締切 2027年1月31日",
-      "eventStart": null,
-      "eventEnd": null,
-      "applyStart": null,
-      "applyEnd": "2027-01-31",
-      "format": "onsite",
-      "area": {
-        "scope": "national",
-        "label": "地域制限なし",
-        "prefectures": [],
-        "note": ""
-      },
-      "venue": {
-        "name": "海外",
-        "address": null,
-        "prefecture": null,
-        "country": "アメリカ"
-      },
-      "onlineTool": null,
-      "summary": "詳細は公式サイトをご確認ください。",
-      "tags": [
-        "留学",
-        "多文化交流",
-        "スポーツ科学"
-      ],
-      "url": "https://kikkakeportal.com/2023/12/25/2381"
     },
     {
       "id": "tokoron-rose-theatre-art-generation-2027",
@@ -1992,54 +1739,6 @@
       "url": "https://compe.japandesign.ne.jp/international-poster-toyama-2027/"
     },
     {
-      "id": "kikkake-4954",
-      "title": "すばる文学賞｜集英社の月刊文芸誌「すばる」｜集英社「第51回すばる文学賞」未発表小説を募集、副賞100万円",
-      "org": "公式サイトを確認",
-      "type": "コンテスト",
-      "audience": "中学生・高校生 対象",
-      "deadline": "応募締切 2027年3月31日",
-      "eventStart": null,
-      "eventEnd": null,
-      "applyStart": null,
-      "applyEnd": "2027-03-31",
-      "format": "submission",
-      "area": {
-        "scope": "national",
-        "label": "地域制限なし",
-        "prefectures": [],
-        "note": ""
-      },
-      "venue": null,
-      "onlineTool": null,
-      "summary": "詳細は公式サイトをご確認ください。",
-      "tags": [],
-      "url": "https://kikkakeportal.com/2024/10/21/4954"
-    },
-    {
-      "id": "kikkake-4946",
-      "title": "新潮新人賞｜特製万年筆と副賞50万円、未発表小説を募集",
-      "org": "公式サイトを確認",
-      "type": "コンテスト",
-      "audience": "中学生・高校生 対象",
-      "deadline": "応募締切 2027年3月31日",
-      "eventStart": null,
-      "eventEnd": null,
-      "applyStart": null,
-      "applyEnd": "2027-03-31",
-      "format": "submission",
-      "area": {
-        "scope": "national",
-        "label": "地域制限なし",
-        "prefectures": [],
-        "note": ""
-      },
-      "venue": null,
-      "onlineTool": null,
-      "summary": "新潮社の「新潮新人賞」は、未発表の小説を対象とする文学賞です。第59回は、正賞の特製万年筆に加えて副賞50万円が贈られます。",
-      "tags": [],
-      "url": "https://kikkakeportal.com/2024/10/21/4946"
-    },
-    {
       "id": "tokoron-ict-student-essay-2026",
       "title": "第8回 一般社団法人ICTマネジメント研究会 懸賞論文アワード",
       "org": "一般社団法人ICTマネジメント研究会",
@@ -2065,30 +1764,6 @@
         "研究発表"
       ],
       "url": "https://compe.japandesign.ne.jp/ict-student-essay-2026/"
-    },
-    {
-      "id": "kikkake-4949",
-      "title": "文藝賞｜未発表小説を公募、受賞作に賞金50万円",
-      "org": "公式サイトを確認",
-      "type": "コンテスト",
-      "audience": "中学生・高校生 対象",
-      "deadline": "応募締切 2027年3月31日",
-      "eventStart": null,
-      "eventEnd": null,
-      "applyStart": null,
-      "applyEnd": "2027-03-31",
-      "format": "submission",
-      "area": {
-        "scope": "national",
-        "label": "地域制限なし",
-        "prefectures": [],
-        "note": ""
-      },
-      "venue": null,
-      "onlineTool": null,
-      "summary": "詳細は公式サイトをご確認ください。",
-      "tags": [],
-      "url": "https://kikkakeportal.com/2024/10/21/4949"
     },
     {
       "id": "tokoron-kyoto-bungaku-2027",
