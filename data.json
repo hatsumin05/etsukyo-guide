@@ -1,6 +1,6 @@
 {
-  "lastSynced": "2026-12-18",
-  "lastSyncedAt": "2026-12-18T09:21:15+09:00",
+  "lastSynced": "2026-12-19",
+  "lastSyncedAt": "2026-12-19T09:14:27+09:00",
   "sources": [
     {
       "id": "qulii",
@@ -316,6 +316,30 @@
       "url": "https://kikkakeportal.com/2026/12/17/8981"
     },
     {
+      "id": "kikkake-8849",
+      "title": "2027年度資生堂子ども財団奨学金｜高校生に年50万円を給付",
+      "org": "公式サイトを確認",
+      "type": "奨学金",
+      "audience": "高校生 対象",
+      "deadline": "応募締切 2026年12月25日",
+      "eventStart": null,
+      "eventEnd": null,
+      "applyStart": null,
+      "applyEnd": "2026-12-25",
+      "format": "onsite",
+      "area": {
+        "scope": "national",
+        "label": "地域制限なし",
+        "prefectures": [],
+        "note": ""
+      },
+      "venue": null,
+      "onlineTool": null,
+      "summary": "「資生堂子ども財団奨学金」は、社会的養護下で暮らし、大学・短期大学・専門学校への進学を目指す人に、年50万円を返済不要で給付する奨学金です。2027年春に高校を卒業予定の人などが対象で、応募締切は2026年12月25日です。",
+      "tags": [],
+      "url": "https://kikkakeportal.com/2026/12/18/8849"
+    },
+    {
       "id": "tokoron-nippon-monodzukuri-design-award-2026",
       "title": "ニッポンものづくりデザインアワード 2026",
       "org": "ニッポンものづくりデザインアワード実行委員会",
@@ -366,34 +390,6 @@
         "映像制作"
       ],
       "url": "https://compe.japandesign.ne.jp/nagoya-screen-jam-2026/"
-    },
-    {
-      "id": "kikkake-9033",
-      "title": "ゴールドマン・サックス NEXT STEP 奨学金｜高校生世代に返済不要の30万円",
-      "org": "公式サイトを確認",
-      "type": "奨学金",
-      "audience": "高校生 対象",
-      "deadline": "応募締切 2026年12月26日",
-      "eventStart": null,
-      "eventEnd": null,
-      "applyStart": null,
-      "applyEnd": "2026-12-26",
-      "format": "onsite",
-      "area": {
-        "scope": "national",
-        "label": "地域制限なし",
-        "prefectures": [],
-        "note": ""
-      },
-      "venue": null,
-      "onlineTool": null,
-      "summary": "認定NPO法人キッズドアが運営する「ゴールドマン・サックス NEXT STEP 奨学金」は、経済的な理由で挑戦や体験の機会が限られている高校生世代を応援する給付型奨学金です。進学・受験、研究、スポーツ、芸術、留学などの活動費として、",
-      "tags": [
-        "留学",
-        "スポーツ科学",
-        "自然科学"
-      ],
-      "url": "https://kikkakeportal.com/2026/12/17/9033"
     },
     {
       "id": "tokoron-nenrin-tanba-etegami-2026",
