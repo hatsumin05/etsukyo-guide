@@ -1,6 +1,6 @@
 {
-  "lastSynced": "2026-12-24",
-  "lastSyncedAt": "2026-12-24T10:16:31+09:00",
+  "lastSynced": "2026-12-27",
+  "lastSyncedAt": "2026-12-27T09:28:49+09:00",
   "sources": [
     {
       "id": "qulii",
@@ -173,165 +173,6 @@
       "url": "https://www.afs.or.jp/goabroad/year-programs/"
     },
     {
-      "id": "kikkake-9105",
-      "title": "国連オンライン研修 United Nations Young Leaders Online Training Programme",
-      "org": "公式サイトを確認",
-      "type": "プログラム",
-      "audience": "高校生・大学生 対象",
-      "deadline": "応募締切 2026年12月24日",
-      "eventStart": null,
-      "eventEnd": null,
-      "applyStart": null,
-      "applyEnd": "2026-12-24",
-      "format": "online",
-      "area": {
-        "scope": "national",
-        "label": "地域制限なし",
-        "prefectures": [],
-        "note": ""
-      },
-      "venue": null,
-      "onlineTool": null,
-      "summary": "国連訓練調査研究所（UNITAR）の「United Nations Young Leaders Online Training Programme」は、国連や多国間外交、SDGs、交渉スキルを英語で学ぶ4週間のオンライン研修です。",
-      "tags": [
-        "英語",
-        "自然科学",
-        "社会科学"
-      ],
-      "url": "https://kikkakeportal.com/2026/12/15/9105"
-    },
-    {
-      "id": "kikkake-8981",
-      "title": "東京大学「AI経営 寄付講座〜AI Business Insights 2027〜」学生無料・全10回オンライン",
-      "org": "公式サイトを確認",
-      "type": "プログラム",
-      "audience": "中学生・高校生 対象",
-      "deadline": "応募締切 2026年12月24日",
-      "eventStart": null,
-      "eventEnd": null,
-      "applyStart": null,
-      "applyEnd": "2026-12-24",
-      "format": "online",
-      "area": {
-        "scope": "national",
-        "label": "地域制限なし",
-        "prefectures": [],
-        "note": ""
-      },
-      "venue": null,
-      "onlineTool": null,
-      "summary": "東京大学松尾・岩澤研究室の「AI経営 寄付講座〜AI Business Insights 2027〜」は、AIを前提に事業や組織をどうつくり直すかを学ぶ全10回のオンライン講座です。中学生から大学院生までの学生は無料で、",
-      "tags": [
-        "自然科学",
-        "プログラミング"
-      ],
-      "url": "https://kikkakeportal.com/2026/12/17/8981"
-    },
-    {
-      "id": "kikkake-8849",
-      "title": "2027年度資生堂子ども財団奨学金｜高校生に年50万円を給付",
-      "org": "公式サイトを確認",
-      "type": "奨学金",
-      "audience": "高校生 対象",
-      "deadline": "応募締切 2026年12月25日",
-      "eventStart": null,
-      "eventEnd": null,
-      "applyStart": null,
-      "applyEnd": "2026-12-25",
-      "format": "onsite",
-      "area": {
-        "scope": "national",
-        "label": "地域制限なし",
-        "prefectures": [],
-        "note": ""
-      },
-      "venue": null,
-      "onlineTool": null,
-      "summary": "「資生堂子ども財団奨学金」は、社会的養護下で暮らし、大学・短期大学・専門学校への進学を目指す人に、年50万円を返済不要で給付する奨学金です。2027年春に高校を卒業予定の人などが対象で、応募締切は2026年12月25日です。",
-      "tags": [],
-      "url": "https://kikkakeportal.com/2026/12/18/8849"
-    },
-    {
-      "id": "tokoron-nippon-monodzukuri-design-award-2026",
-      "title": "ニッポンものづくりデザインアワード 2026",
-      "org": "ニッポンものづくりデザインアワード実行委員会",
-      "type": "コンテスト",
-      "audience": "高校生、学生限定 / ●応募時に全国の高校、専門学校、短大、大学、大学院に在籍している学生・生徒 ●受賞後…",
-      "deadline": "2026年12月25日 (金) 作品提出・応募締切、必着※フィードバック希望提出期限:2026年11月16日(月)",
-      "eventStart": null,
-      "eventEnd": null,
-      "applyStart": null,
-      "applyEnd": "2026-12-25",
-      "format": "submission",
-      "area": {
-        "scope": "national",
-        "label": "地域制限なし",
-        "prefectures": [],
-        "note": ""
-      },
-      "venue": null,
-      "onlineTool": null,
-      "summary": "テーマにそったデザイン提案(テーマ: （1）株式会社エクセレ：生活の明暗を美しく彩るペンダントライト （2）岡崎製材株式会社：「樹種の違い」を活か…)",
-      "tags": [
-        "デザイン"
-      ],
-      "url": "https://compe.japandesign.ne.jp/nippon-monodzukuri-design-award-2026/"
-    },
-    {
-      "id": "tokoron-nagoya-screen-jam-2026",
-      "title": "名古屋未来映像コンテスト 2026 「Nagoya Screen JAM」",
-      "org": "公益財団法人 名古屋市文化振興事業団(中村文化小劇場) 共催:名古屋未来映像コンテスト製作委員会",
-      "type": "コンテスト",
-      "audience": "●上映会の授賞式に出席できること ●映画館での上映、テレビでの放送、動画配信サービスでの配信…",
-      "deadline": "2026年12月25日 (金) 作品提出・応募締切、必着",
-      "eventStart": null,
-      "eventEnd": null,
-      "applyStart": null,
-      "applyEnd": "2026-12-25",
-      "format": "submission",
-      "area": {
-        "scope": "national",
-        "label": "地域制限なし",
-        "prefectures": [],
-        "note": ""
-      },
-      "venue": null,
-      "onlineTool": null,
-      "summary": "2025年1月以降に完成した映像作品を募集。",
-      "tags": [
-        "映像制作"
-      ],
-      "url": "https://compe.japandesign.ne.jp/nagoya-screen-jam-2026/"
-    },
-    {
-      "id": "kikkake-9033",
-      "title": "ゴールドマン・サックス NEXT STEP 奨学金｜高校生世代に返済不要の30万円",
-      "org": "公式サイトを確認",
-      "type": "奨学金",
-      "audience": "高校生 対象",
-      "deadline": "応募締切 2026年12月26日",
-      "eventStart": null,
-      "eventEnd": null,
-      "applyStart": null,
-      "applyEnd": "2026-12-26",
-      "format": "onsite",
-      "area": {
-        "scope": "national",
-        "label": "地域制限なし",
-        "prefectures": [],
-        "note": ""
-      },
-      "venue": null,
-      "onlineTool": null,
-      "summary": "認定NPO法人キッズドアが運営する「ゴールドマン・サックス NEXT STEP 奨学金」は、経済的な理由で挑戦や体験の機会が限られている高校生世代を応援する給付型奨学金です。進学・受験、研究、スポーツ、芸術、留学などの活動費として、",
-      "tags": [
-        "留学",
-        "スポーツ科学",
-        "自然科学"
-      ],
-      "url": "https://kikkakeportal.com/2026/12/17/9033"
-    },
-    {
       "id": "tokoron-nenrin-tanba-etegami-2026",
       "title": "第10回 心を届ける たんば絵てがみコンクール",
       "org": "兵庫県立丹波年輪の里",
@@ -436,6 +277,38 @@
         "デザイン"
       ],
       "url": "https://compe.japandesign.ne.jp/isesaki-meisen-design-2026/"
+    },
+    {
+      "id": "kikkake-8977",
+      "title": "日本インド学生会議｜JISC｜第31期日本インド学生会議｜インドでの日印交流を企画・運営",
+      "org": "公式サイトを確認",
+      "type": "プログラム",
+      "audience": "高校生・大学生 対象",
+      "deadline": "応募締切 2026年12月31日",
+      "eventStart": null,
+      "eventEnd": null,
+      "applyStart": null,
+      "applyEnd": "2026-12-31",
+      "format": "onsite",
+      "area": {
+        "scope": "national",
+        "label": "地域制限なし",
+        "prefectures": [],
+        "note": ""
+      },
+      "venue": {
+        "name": "海外",
+        "address": null,
+        "prefecture": null,
+        "country": "インド"
+      },
+      "onlineTool": null,
+      "summary": "日本インド学生会議（JISC）の第31期実行委員として、インドでの日印学生交流を1年間かけて企画・運営する学生を募集しています。2027年4月時点で大学などに在籍する人が対象で、本会議の往復航空券や宿泊費、",
+      "tags": [
+        "留学",
+        "多文化交流"
+      ],
+      "url": "https://kikkakeportal.com/2026/12/25/8977"
     },
     {
       "id": "kikkake-8902",
@@ -1123,6 +996,32 @@
         "アート"
       ],
       "url": "https://compe.japandesign.ne.jp/soo-yoshii-junji-2027/"
+    },
+    {
+      "id": "tokoron-hokkaido-salaryman-senryu-2027",
+      "title": "第8回 どさんこ北海道自慢サラ川（川柳）",
+      "org": "北海道、第一生命保険株式会社",
+      "type": "コンテスト",
+      "audience": "【こどもの部】 小学生、中学生、高校生 【大人の部】 こどもの部の対象とならない大人",
+      "deadline": "2027年01月20日 (水) 作品提出・応募締切、必着",
+      "eventStart": null,
+      "eventEnd": null,
+      "applyStart": null,
+      "applyEnd": "2027-01-20",
+      "format": "submission",
+      "area": {
+        "scope": "national",
+        "label": "地域制限なし",
+        "prefectures": [],
+        "note": ""
+      },
+      "venue": null,
+      "onlineTool": null,
+      "summary": "テーマにそった自作未発表の川柳(テーマ: 北海道に関することなら何でも可)を募集。",
+      "tags": [
+        "短歌・俳句"
+      ],
+      "url": "https://compe.japandesign.ne.jp/hokkaido-salaryman-senryu-2027/"
     },
     {
       "id": "kikkake-8988",
@@ -1956,6 +1855,30 @@
         "写真"
       ],
       "url": "https://compe.japandesign.ne.jp/sangakusyashin-photo-student-2027/"
+    },
+    {
+      "id": "tokoron-entreplanet-gec-2027",
+      "title": "Global Enterprise Challenge 2027",
+      "org": "特定非営利活動法人 アントレプレナーシップ開発センター",
+      "type": "コンテスト",
+      "audience": "高校生、学生限定 / ●世界大会の時点で15~18歳で日本にある高校(高専)に通学していること",
+      "deadline": "2027年02月28日 (日) 事前登録締切、必着※参加費振込期限:3月1日(月)17:00必着",
+      "eventStart": null,
+      "eventEnd": null,
+      "applyStart": null,
+      "applyEnd": "2027-02-28",
+      "format": "submission",
+      "area": {
+        "scope": "national",
+        "label": "地域制限なし",
+        "prefectures": [],
+        "note": ""
+      },
+      "venue": null,
+      "onlineTool": null,
+      "summary": "課題にそった事業アイデアを募集。",
+      "tags": [],
+      "url": "https://compe.japandesign.ne.jp/entreplanet-gec-2027/"
     },
     {
       "id": "tokoron-ikedakatsumi-award-2027",
