@@ -1,6 +1,6 @@
 {
-  "lastSynced": "2026-12-28",
-  "lastSyncedAt": "2026-12-28T09:49:43+09:00",
+  "lastSynced": "2026-12-29",
+  "lastSyncedAt": "2026-12-29T12:34:39+09:00",
   "sources": [
     {
       "id": "qulii",
@@ -171,60 +171,6 @@
         "英語"
       ],
       "url": "https://www.afs.or.jp/goabroad/year-programs/"
-    },
-    {
-      "id": "tokoron-nenrin-tanba-etegami-2026",
-      "title": "第10回 心を届ける たんば絵てがみコンクール",
-      "org": "兵庫県立丹波年輪の里",
-      "type": "コンテスト",
-      "audience": "参加資格の制限なし",
-      "deadline": "2026年12月27日 (日) 作品提出・応募締切、必着※郵送の場合は、消印有効",
-      "eventStart": null,
-      "eventEnd": null,
-      "applyStart": null,
-      "applyEnd": "2026-12-27",
-      "format": "submission",
-      "area": {
-        "scope": "national",
-        "label": "地域制限なし",
-        "prefectures": [],
-        "note": ""
-      },
-      "venue": null,
-      "onlineTool": null,
-      "summary": "テーマにそった絵手紙を募集。",
-      "tags": [
-        "アート",
-        "文章・作文"
-      ],
-      "url": "https://compe.japandesign.ne.jp/nenrin-tanba-etegami-2026/"
-    },
-    {
-      "id": "tokoron-miyazaki-sports-tanka-2026",
-      "title": "日本のひなた宮崎 国スポ・障スポ記念 スポーツ短歌コンクール",
-      "org": "宮崎県、日本のひなた宮崎国スポ・障スポ実行委員会",
-      "type": "コンテスト",
-      "audience": "小学生以上",
-      "deadline": "2026年12月28日 (月) 作品提出・応募締切、必着※郵送の場合は、消印有効",
-      "eventStart": null,
-      "eventEnd": null,
-      "applyStart": null,
-      "applyEnd": "2026-12-28",
-      "format": "submission",
-      "area": {
-        "scope": "national",
-        "label": "地域制限なし",
-        "prefectures": [],
-        "note": ""
-      },
-      "venue": null,
-      "onlineTool": null,
-      "summary": "テーマにそった自作未発表の短歌(テーマ: 「スポーツを題材とした作品」)を募集。",
-      "tags": [
-        "短歌・俳句",
-        "スポーツ科学"
-      ],
-      "url": "https://compe.japandesign.ne.jp/miyazaki-sports-tanka-2026/"
     },
     {
       "id": "tokoron-eiyo-happy-2026-2",
@@ -1101,6 +1047,33 @@
         "映像制作"
       ],
       "url": "https://compe.japandesign.ne.jp/tsk-eizo-2027/"
+    },
+    {
+      "id": "tokoron-aac-2027",
+      "title": "AAC2027ポスターコンペ",
+      "org": "株式会社アーバネットコーポレーション",
+      "type": "コンテスト",
+      "audience": "学生限定 / 全国の大学・大学院・短期大学・専門学校・高校等で、美術・芸術・デザイン・建築・空間演出等を学んでいる学生(研究生含む)",
+      "deadline": "2027年01月24日 (日) 作品提出・応募締切",
+      "eventStart": null,
+      "eventEnd": null,
+      "applyStart": null,
+      "applyEnd": "2027-01-24",
+      "format": "submission",
+      "area": {
+        "scope": "national",
+        "label": "地域制限なし",
+        "prefectures": [],
+        "note": ""
+      },
+      "venue": null,
+      "onlineTool": null,
+      "summary": "「ART MEETS ARCHITECTURE COMPETITION（AAC）」は、新築マンションのエントランスホールに展示する立体アート作品を、全国の学生から募集するアートコンペティションです。 「AAC2027ポス",
+      "tags": [
+        "デザイン",
+        "アート"
+      ],
+      "url": "https://compe.japandesign.ne.jp/aac-2027/"
     },
     {
       "id": "tokoron-kawahara-illust-2027",
