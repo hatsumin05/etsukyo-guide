@@ -1,6 +1,6 @@
 {
-  "lastSynced": "2026-12-29",
-  "lastSyncedAt": "2026-12-29T12:34:39+09:00",
+  "lastSynced": "2026-12-30",
+  "lastSyncedAt": "2026-12-30T10:49:43+09:00",
   "sources": [
     {
       "id": "qulii",
@@ -260,14 +260,14 @@
       "id": "kikkake-8902",
       "title": "【賞金最大500米ドル】日中韓協力事務局（TCS）日中韓フォトコンテスト作品募集！",
       "org": "公式サイトを確認",
-      "type": "プログラム",
+      "type": "コンテスト",
       "audience": "中学生・高校生 対象",
       "deadline": "応募締切 2027年1月4日",
       "eventStart": null,
       "eventEnd": null,
       "applyStart": null,
       "applyEnd": "2027-01-04",
-      "format": "online",
+      "format": "submission",
       "area": {
         "scope": "national",
         "label": "地域制限なし",
@@ -361,6 +361,38 @@
         "研究発表"
       ],
       "url": "https://compe.japandesign.ne.jp/resas-edu-idea-connect-2027/"
+    },
+    {
+      "id": "kikkake-2264",
+      "title": "柳井正財団 第11期公募制海外大学奨学金（合格型）｜米英加大を目指す高校生向け・2027年秋入学",
+      "org": "公式サイトを確認",
+      "type": "奨学金",
+      "audience": "高校生 対象",
+      "deadline": "応募締切 2027年1月7日",
+      "eventStart": null,
+      "eventEnd": null,
+      "applyStart": null,
+      "applyEnd": "2027-01-07",
+      "format": "onsite",
+      "area": {
+        "scope": "national",
+        "label": "地域制限なし",
+        "prefectures": [],
+        "note": ""
+      },
+      "venue": {
+        "name": "海外",
+        "address": null,
+        "prefecture": null,
+        "country": null
+      },
+      "onlineTool": null,
+      "summary": "詳細は公式サイトをご確認ください。",
+      "tags": [
+        "留学",
+        "多文化交流"
+      ],
+      "url": "https://kikkakeportal.com/2023/12/09/2264"
     },
     {
       "id": "kikkake-2043",
@@ -732,6 +764,33 @@
         "デザイン"
       ],
       "url": "https://compe.japandesign.ne.jp/jalc-design-2027/"
+    },
+    {
+      "id": "kikkake-9117",
+      "title": "【小学生から大学生まで対象】明光教育研究所 第13回給付奨学金｜最大80万円を給付",
+      "org": "公式サイトを確認",
+      "type": "奨学金",
+      "audience": "小学生・中学生 対象",
+      "deadline": "応募締切 2027年1月14日",
+      "eventStart": null,
+      "eventEnd": null,
+      "applyStart": null,
+      "applyEnd": "2027-01-14",
+      "format": "onsite",
+      "area": {
+        "scope": "national",
+        "label": "地域制限なし",
+        "prefectures": [],
+        "note": ""
+      },
+      "venue": null,
+      "onlineTool": null,
+      "summary": "公益財団法人明光教育研究所の「第13回給付奨学金」は、経済的な理由で学習機会を得にくい子どもたちを支える給付型奨学金です。2027年4月時点で小学5・6年生から大学生等までが対象で、生育環境の条件を満たせば、",
+      "tags": [
+        "自然科学",
+        "社会科学"
+      ],
+      "url": "https://kikkakeportal.com/2026/12/29/9117"
     },
     {
       "id": "tokoron-kyoto-seika-award-2027",
