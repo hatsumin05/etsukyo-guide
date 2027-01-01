@@ -1,6 +1,6 @@
 {
-  "lastSynced": "2026-12-31",
-  "lastSyncedAt": "2026-12-31T10:34:05+09:00",
+  "lastSynced": "2027-01-01",
+  "lastSyncedAt": "2027-01-01T10:50:51+09:00",
   "sources": [
     {
       "id": "qulii",
@@ -171,90 +171,6 @@
         "英語"
       ],
       "url": "https://www.afs.or.jp/goabroad/year-programs/"
-    },
-    {
-      "id": "tokoron-eiyo-happy-2026-2",
-      "title": "Happy栄養コンテスト 2026",
-      "org": "一般社団法人 全国栄養士養成施設協会",
-      "type": "コンテスト",
-      "audience": "【中学生・高校生部門】 中学生・高校生の方",
-      "deadline": "2026年12月31日 (木) 作品提出・応募締切、必着",
-      "eventStart": null,
-      "eventEnd": null,
-      "applyStart": null,
-      "applyEnd": "2026-12-31",
-      "format": "submission",
-      "area": {
-        "scope": "national",
-        "label": "地域制限なし",
-        "prefectures": [],
-        "note": ""
-      },
-      "venue": null,
-      "onlineTool": null,
-      "summary": "テーマにそった写真と作文(テーマ: 「朝ごはん」)を募集。",
-      "tags": [
-        "文章・作文"
-      ],
-      "url": "https://compe.japandesign.ne.jp/eiyo-happy-2026-2/"
-    },
-    {
-      "id": "tokoron-isesaki-meisen-design-2026",
-      "title": "ISESAKI MEISEN Design Award 2026",
-      "org": "伊勢崎市観光物産協会 共催:群馬県伊勢崎市",
-      "type": "コンテスト",
-      "audience": "一次通過者は2027年3月6日(土)にメガネのイタガキ文化ホール伊勢崎 小ホールにて選考会があるため、選考会に来られる方",
-      "deadline": "2026年12月31日 (木) 作品提出・オンライン応募締切※郵送の場合は、12月28日(月)必着※窓口持参の場合は、12月28日(月)17:00まで",
-      "eventStart": null,
-      "eventEnd": null,
-      "applyStart": null,
-      "applyEnd": "2026-12-31",
-      "format": "submission",
-      "area": {
-        "scope": "national",
-        "label": "地域制限なし",
-        "prefectures": [],
-        "note": ""
-      },
-      "venue": null,
-      "onlineTool": null,
-      "summary": "伊勢崎銘仙のスピリットを受け継ぐ「次世代テキスタイルのためのパターンデザイン」を募集。",
-      "tags": [
-        "デザイン"
-      ],
-      "url": "https://compe.japandesign.ne.jp/isesaki-meisen-design-2026/"
-    },
-    {
-      "id": "kikkake-8977",
-      "title": "日本インド学生会議｜JISC｜第31期日本インド学生会議｜インドでの日印交流を企画・運営",
-      "org": "公式サイトを確認",
-      "type": "プログラム",
-      "audience": "高校生・大学生 対象",
-      "deadline": "応募締切 2026年12月31日",
-      "eventStart": null,
-      "eventEnd": null,
-      "applyStart": null,
-      "applyEnd": "2026-12-31",
-      "format": "onsite",
-      "area": {
-        "scope": "national",
-        "label": "地域制限なし",
-        "prefectures": [],
-        "note": ""
-      },
-      "venue": {
-        "name": "海外",
-        "address": null,
-        "prefecture": null,
-        "country": "インド"
-      },
-      "onlineTool": null,
-      "summary": "日本インド学生会議（JISC）の第31期実行委員として、インドでの日印学生交流を1年間かけて企画・運営する学生を募集しています。2027年4月時点で大学などに在籍する人が対象で、本会議の往復航空券や宿泊費、",
-      "tags": [
-        "留学",
-        "多文化交流"
-      ],
-      "url": "https://kikkakeportal.com/2026/12/25/8977"
     },
     {
       "id": "kikkake-8902",
