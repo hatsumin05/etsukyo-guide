@@ -1,6 +1,6 @@
 {
-  "lastSynced": "2027-01-01",
-  "lastSyncedAt": "2027-01-01T10:50:51+09:00",
+  "lastSynced": "2027-01-02",
+  "lastSyncedAt": "2027-01-02T10:53:23+09:00",
   "sources": [
     {
       "id": "qulii",
@@ -171,6 +171,32 @@
         "英語"
       ],
       "url": "https://www.afs.or.jp/goabroad/year-programs/"
+    },
+    {
+      "id": "kikkake-9147",
+      "title": "学生ビジネスプランコンテスト「JUMP NEXT」 - AgVenture Lab (アグベンチャーラボ)｜食・農のアイデアで賞金総額100万円",
+      "org": "公式サイトを確認",
+      "type": "コンテスト",
+      "audience": "高校生・大学生 対象",
+      "deadline": "応募締切 2027年1月3日",
+      "eventStart": null,
+      "eventEnd": null,
+      "applyStart": null,
+      "applyEnd": "2027-01-03",
+      "format": "submission",
+      "area": {
+        "scope": "national",
+        "label": "地域制限なし",
+        "prefectures": [],
+        "note": ""
+      },
+      "venue": null,
+      "onlineTool": null,
+      "summary": "一般社団法人AgVenture Labが主催する「JUMP NEXT」は、食・農・地域の課題を解決するビジネスアイデアを学生から募集するコンテストです。個人または学生が代表を務めるチームで応募でき、賞金総額は100万円。",
+      "tags": [
+        "起業"
+      ],
+      "url": "https://kikkakeportal.com/2027/01/01/9147"
     },
     {
       "id": "kikkake-8902",
